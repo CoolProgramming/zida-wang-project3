@@ -1,0 +1,270 @@
+.app {
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #d9d9d9;
+  background: #ffffff;
+}
+
+.brand-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand {
+  margin: 0;
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #222;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  background: #efefef;
+}
+
+.username-pill {
+  display: inline-block;
+  background: #e8f1ff;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-weight: 600;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.home {
+  text-align: center;
+}
+
+.home-links,
+.toolbar-buttons,
+.game-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.home-links {
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.button-link,
+button {
+  display: inline-block;
+  border: 1px solid #222;
+  background: #222;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-link.secondary {
+  background: #fff;
+  color: #222;
+}
+
+.danger-button {
+  background: #8b1e1e;
+  border-color: #8b1e1e;
+}
+
+button:hover,
+.button-link:hover {
+  opacity: 0.9;
+}
+
+.game-list {
+  margin-top: 16px;
+}
+
+.column-list {
+  flex-direction: column;
+}
+
+.game-item {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  flex: 1 1 240px;
+}
+
+.toolbar {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.timer,
+.message {
+  margin: 6px 0 0;
+}
+
+.message {
+  color: green;
+  font-weight: 600;
+}
+
+.board-wrap {
+  display: grid;
+  justify-items: center;
+}
+
+.board {
+  display: grid;
+  width: min(100%, 560px);
+  margin: 0 auto;
+  border: 2px solid #222;
+  background: #222;
+  gap: 1px;
+}
+
+.cell {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: clamp(16px, 2vw, 22px);
+  background: #fff;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background: #f5f5f5;
+}
+
+.cell-selected {
+  background: #e8f1ff;
+}
+
+.cell-fixed {
+  font-weight: 700;
+  background: #f1f1f1;
+}
+
+.cell-incorrect {
+  box-shadow: inset 0 0 0 2px red;
+}
+
+.cell-disabled {
+  cursor: not-allowed;
+}
+
+.cell-right-bold {
+  border-right: 2px solid #222;
+}
+
+.cell-bottom-bold {
+  border-bottom: 2px solid #222;
+}
+
+.form-card {
+  max-width: 420px;
+}
+
+.form-field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.form-field input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.score-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.score-table th,
+.score-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.simple-list {
+  padding-left: 20px;
+}
+
+.center-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.spacing-bottom {
+  margin-bottom: 12px;
+}
+
+.muted {
+  color: #666;
+}
+
+.centered {
+  text-align: center;
+}
+
+.error-text {
+  color: #b00020;
+  margin-bottom: 10px;
+}
+
+.game-footer,
+.score-section {
+  margin-top: 18px;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 16px 12px 28px;
+  }
+
+  .navbar {
+    align-items: flex-start;
+  }
+}
